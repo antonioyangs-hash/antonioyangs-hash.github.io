@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://antonioyangs-hash.github.io/sitemap.xml
 Sitemap: https://antonioyangs-hash.github.io/acns-solutions/sitemap.xml
